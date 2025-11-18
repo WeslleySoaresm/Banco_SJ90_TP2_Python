@@ -1,0 +1,48 @@
+2025-11-18 00:15:35.368054 - Convertido lista para dicionário
+2025-11-18 00:15:35.368106 - Convertido lista para dicionário
+2025-11-18 00:15:35.368109 - Convertido lista para dicionário
+2025-11-18 00:15:35.368111 - Convertido lista para dicionário
+2025-11-18 00:15:35.833261 - Teste de lista gerado
+2025-11-18 00:15:35.833272 - Calcula o tempo médio de uma lista de valores gerado
+2025-11-18 00:15:35.834653 - Teste de dict gerado
+2025-11-18 00:15:35.834656 - Calcula o tempo médio de uma lista de valores gerado
+2025-11-18 00:15:35.834778 - CPFS duplicado removido gerado
+2025-11-18 00:15:35.834794 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834796 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834798 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834799 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834801 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834802 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834804 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834805 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834806 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834807 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834809 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834810 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834811 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834812 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834814 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834815 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834816 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834817 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834819 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834820 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834821 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834822 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834824 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834825 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834827 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834828 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834830 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834831 - CPFS repedito na lista original gerado
+2025-11-18 00:15:35.834853 - Clientes que aparecem em pelo menos duas campanhas gerado
+2025-11-18 00:15:35.834855 - Clientes que estão em Crédito Rápido e Invest Plus gerado
+2025-11-18 00:15:35.834859 - Clientes que estão em Crédito Rápido e Cashback Fidelidade gerado
+2025-11-18 00:15:35.834862 - Clientes que estão em Invest Plus e Cashback Fidelidade gerado
+2025-11-18 00:15:35.834884 - Clientes exclusivos de cada campanha gerado
+2025-11-18 00:15:35.834890 - Clientes que aparecem em todas as três campanhas gerado
+2025-11-18 00:15:35.834896 - União de todos os clientes das campanhas gerado
+2025-11-18 00:15:35.834907 - remove contas inativas e retorna atulizado gerado
+2025-11-18 00:15:35.836832 - Função única para criar (gravar) e ler arquivos TXT ou JSON gerado
+2025-11-18 00:15:35.837396 - Filtra clientes com saldo > 1000 e salva em um novo arquivo JSON gerado
+2025-11-18 00:15:35.848653 - Importar o arquivo CSV gerado
